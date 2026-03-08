@@ -1,3 +1,5 @@
-link =  admin291.pythonanywhere.com     website name= FindaMate    
+Website name= FindaMate    
 
-discription = FindaMate is a local sports and appointment network designed to connect people looking for teammates or opponents in their area.
+Link =  admin291.pythonanywhere.com   
+
+Discription = FindaMate is a local sports and appointment network designed to connect people looking for teammates or opponents in their area.
